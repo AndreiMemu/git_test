@@ -1,1 +1,2 @@
 i am currently learning and training for web dev
+it is nice to know git
